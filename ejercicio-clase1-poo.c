@@ -19,11 +19,11 @@ do {
 
 
 if (prom <11){
-        printf ("/nReprobado");
+        printf ("/nESTUDIANTE REPROBADO");
     }else if (prom >11 && prom <=13.99) {
-    printf ("/nSupletorio");
+    printf ("/nESTUDIANTE SUPLETORIOS");
     }else {
-    printf ("/nAprobado");
+    printf ("/nESTUDIANTE APROBADO");
     }
     return 0;
 
